@@ -1,0 +1,4 @@
+project_id = "xdktvirlxbgirukehfkh"
+
+[functions.generate-trip]
+verify_jwt = false
